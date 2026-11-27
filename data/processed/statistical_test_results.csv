@@ -1,0 +1,5 @@
+Analysis,Statistic,P_Value
+Options vs Duration - Spearman,0.194262,0.0
+Postponed vs Duration - Mann Whitney,2324795.5,0.0
+Changed Decision vs Postponement - Chi Square,1.195616,0.2742
+Satisfaction by Category - Kruskal Wallis,5.968067,0.543483
