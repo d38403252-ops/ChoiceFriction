@@ -1,0 +1,9 @@
+Metric,Value,Description
+Participants,300.0,Unique synthetic participants
+Decision records,4482.0,Repeated decisions from participants
+Option records,20844.0,One record per option considered
+Mean decisions per participant,14.94,Decision records per person
+Mean decision duration (minutes),23.38,Across all synthetic decisions
+Median decision duration (minutes),15.0,Across all synthetic decisions
+Postponed decision rate (%),23.85,Share marked postponed
+Completed decision rate (%),94.29,Share completed

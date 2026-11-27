@@ -1,0 +1,9 @@
+Decision_Category,Total_Decisions,Average_Duration,Median_Duration,Average_Satisfaction
+Career,443,57.35,44.0,3.7
+Daily_Routine,665,10.01,8.0,3.75
+Education,629,35.5,28.0,3.72
+Entertainment,530,13.11,11.0,3.75
+Food,753,8.18,6.0,3.71
+Shopping,654,23.25,17.0,3.77
+Technology,328,26.49,22.0,3.81
+Travel,480,27.93,23.0,3.78
